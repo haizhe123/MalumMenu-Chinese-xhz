@@ -1,4 +1,4 @@
-# MalumMenu-Chinese-xhz
+# MalumMenu by xhz
 一款易于使用的《Among Us》作弊菜单，拥有简洁的图形界面和多种实用模块
 由于我是刚开始做，所以有些地方可能没有翻译，如果发现可以来联系我QQ：3631707068
 <p align="center">
