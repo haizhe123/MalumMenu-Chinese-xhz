@@ -37,7 +37,7 @@ public class TasksUI : MonoBehaviour
 
         UIHelpers.ApplyUIColor();
 
-        windowRect = GUI.Window((int)WindowId.TasksUI, windowRect, (GUI.WindowFunction)TasksWindow, "Tasks");
+        windowRect = GUI.Window((int)WindowId.TasksUI, windowRect, (GUI.WindowFunction)TasksWindow, "任务");
     }
 
     private void TasksWindow(int windowID)
@@ -102,7 +102,7 @@ public class TasksUI : MonoBehaviour
                     //_tasksString.Append($"Task Type: {task.TaskType.ToString()}");
                     var taskText = _tasksString.ToString();
 
-                    if (taskText.Contains("You're dead") || taskText.Contains("Sabotage and kill")) continue;
+                    if (taskText.Contains("你死掉了") || taskText.Contains("蓄意破坏并杀害")) continue;
 
                     GUILayout.BeginHorizontal();
                     GUILayout.Label(taskText.Replace("\n", "").Replace("</color>", "").Replace("<color=#00DD00FF>", "").Replace("<color=#FFFF00FF>", ""));
@@ -116,7 +116,7 @@ public class TasksUI : MonoBehaviour
                     {
                         if (player == PlayerControl.LocalPlayer)
                         {
-                            if (GUILayout.Button("Complete", GUIStylePreset.NormalButton))
+                            if (GUILayout.Button("完成", GUIStylePreset.NormalButton))
                             {
                                 PlayerControl.LocalPlayer.RpcCompleteTask(task.Id);
                             }
@@ -135,7 +135,7 @@ public class TasksUI : MonoBehaviour
 
         GUILayout.EndScrollView();
 
-        if (GUILayout.Button("Complete My Tasks", GUIStylePreset.NormalButton))
+        if (GUILayout.Button("完成我的任务", GUIStylePreset.NormalButton))
         {
             CheatToggles.completeMyTasks = true;
         }

@@ -42,7 +42,7 @@ public class ShipTab : ITab
 
         CheatToggles.autoReportBodies = GUILayout.Toggle(CheatToggles.autoReportBodies, " 自动报告尸体");
 
-        CheatToggles.autoOpenDoorsOnUse = GUILayout.Toggle(CheatToggles.autoOpenDoorsOnUse, " 交互式自动开门");
+        CheatToggles.autoOpenDoorsOnUse = GUILayout.Toggle(CheatToggles.autoOpenDoorsOnUse, " 交互时自动开门");
     }
 
     private void DrawSabotage()

@@ -40,7 +40,7 @@ public class ESPTab : ITab
 
         CheatToggles.seeRoles = GUILayout.Toggle(CheatToggles.seeRoles, " 身份可视");
 
-        CheatToggles.seeGhosts = GUILayout.Toggle(CheatToggles.seeGhosts, " 鬼魂可视");
+        CheatToggles.seeGhosts = GUILayout.Toggle(CheatToggles.seeGhosts, " 灵魂可视");
 
         CheatToggles.noShadows = GUILayout.Toggle(CheatToggles.noShadows, " 无阴影");
 

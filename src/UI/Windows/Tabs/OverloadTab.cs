@@ -5,7 +5,7 @@ namespace MalumMenu;
 
 public class OverloadTab : ITab
 {
-    public string name => "过载";
+    public string name => "炸房";
     public Texture2D icon => Assets.TabIcons.Overload;
 
     private GUIStyle _sliderSubtitle;
