@@ -75,7 +75,7 @@ public class HostOnlyTab : ITab
 
     private void DrawMeetings()
     {
-        GUILayout.Label(" 讨论", GUIStylePreset.TabSubtitle);
+        GUILayout.Label(" 会议", GUIStylePreset.TabSubtitle);
 
         CheatToggles.skipMeeting = GUILayout.Toggle(CheatToggles.skipMeeting, " 跳过会议");
 

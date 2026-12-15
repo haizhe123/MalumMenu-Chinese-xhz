@@ -34,13 +34,13 @@ public class ShipTab : ITab
     {
         CheatToggles.unfixableLights = GUILayout.Toggle(CheatToggles.unfixableLights, " 破坏灯光");
 
-        // CheatToggles.reportBody = GUILayout.Toggle(CheatToggles.reportBody, " Report Body");
+        //CheatToggles.reportBody = GUILayout.Toggle(CheatToggles.reportBody, " 报告尸体");
 
         CheatToggles.callMeeting = GUILayout.Toggle(CheatToggles.callMeeting, " 召开会议");
 
         CheatToggles.closeMeeting = GUILayout.Toggle(CheatToggles.closeMeeting, " 关闭会议");
 
-        CheatToggles.autoReportBodies = GUILayout.Toggle(CheatToggles.autoReportBodies, " 自动报告实体");
+        CheatToggles.autoReportBodies = GUILayout.Toggle(CheatToggles.autoReportBodies, " 自动报告尸体");
 
         CheatToggles.autoOpenDoorsOnUse = GUILayout.Toggle(CheatToggles.autoOpenDoorsOnUse, " 交互式自动开门");
     }

@@ -63,14 +63,14 @@ public class RolesTab : ITab
 
         CheatToggles.killReach = GUILayout.Toggle(CheatToggles.killReach, " 远距离击杀");
 
-        // CheatToggles.impostorTasks = GUILayout.Toggle(CheatToggles.impostorTasks, " Allow Tasks");
+        //CheatToggles.impostorTasks = GUILayout.Toggle(CheatToggles.impostorTasks, " 允许任务");
     }
 
     private void DrawShapeshifter()
     {
         GUILayout.Label("变形", GUIStylePreset.TabSubtitle);
 
-        CheatToggles.noShapeshiftAnim = GUILayout.Toggle(CheatToggles.noShapeshiftAnim, " 无变形的动画");
+        CheatToggles.noShapeshiftAnim = GUILayout.Toggle(CheatToggles.noShapeshiftAnim, " 无变形动画");
 
         CheatToggles.endlessSsDuration = GUILayout.Toggle(CheatToggles.endlessSsDuration, " 无变形冷却");
     }

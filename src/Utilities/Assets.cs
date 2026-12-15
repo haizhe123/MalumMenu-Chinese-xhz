@@ -46,5 +46,6 @@ public abstract class Assets
         public static readonly Texture2D Modes = new TextureAsset($"{BasePath}.modes.png");
         public static readonly Texture2D Config = new TextureAsset($"{BasePath}.config.png");
         public static readonly Texture2D Overload = new TextureAsset($"{BasePath}.overload.png");
+        public static readonly Texture2D Made = new TextureAsset($"{BasePath}.made.png");
     }
 }

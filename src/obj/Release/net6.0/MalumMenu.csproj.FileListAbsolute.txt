@@ -8,3 +8,13 @@ D:\Desktop\MalumMenu-3.4.0\src\obj\Release\net6.0\MalumMenu.csproj.CoreCompileIn
 D:\Desktop\MalumMenu-3.4.0\src\obj\Release\net6.0\MalumMenu.dll
 D:\Desktop\MalumMenu-3.4.0\src\obj\Release\net6.0\refint\MalumMenu.dll
 D:\Desktop\MalumMenu-3.4.0\src\obj\Release\net6.0\ref\MalumMenu.dll
+D:\Desktop\AU模组菜单汉化\MalumMenu-3.4.0\src\obj\Release\net6.0\MalumMenu.csproj.AssemblyReference.cache
+D:\Desktop\AU模组菜单汉化\MalumMenu-3.4.0\src\obj\Release\net6.0\MalumMenu.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\AU模组菜单汉化\MalumMenu-3.4.0\src\obj\Release\net6.0\MalumMenu.AssemblyInfoInputs.cache
+D:\Desktop\AU模组菜单汉化\MalumMenu-3.4.0\src\obj\Release\net6.0\MalumMenu.AssemblyInfo.cs
+D:\Desktop\AU模组菜单汉化\MalumMenu-3.4.0\src\obj\Release\net6.0\MalumMenu.csproj.CoreCompileInputs.cache
+D:\Desktop\AU模组菜单汉化\MalumMenu-3.4.0\src\obj\Release\net6.0\MalumMenu.dll
+D:\Desktop\AU模组菜单汉化\MalumMenu-3.4.0\src\obj\Release\net6.0\refint\MalumMenu.dll
+D:\Desktop\AU模组菜单汉化\MalumMenu-3.4.0\src\bin\Release\net6.0\MalumMenu.deps.json
+D:\Desktop\AU模组菜单汉化\MalumMenu-3.4.0\src\bin\Release\net6.0\MalumMenu.dll
+D:\Desktop\AU模组菜单汉化\MalumMenu-3.4.0\src\obj\Release\net6.0\ref\MalumMenu.dll

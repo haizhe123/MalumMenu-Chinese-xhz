@@ -4610,14 +4610,14 @@
   "project": {
     "version": "3.4.0",
     "restore": {
-      "projectUniqueName": "D:\\Desktop\\MalumMenu-3.4.0\\src\\MalumMenu.csproj",
+      "projectUniqueName": "D:\\Desktop\\AU模组菜单汉化\\MalumMenu-3.4.0\\src\\MalumMenu.csproj",
       "projectName": "MalumMenu",
-      "projectPath": "D:\\Desktop\\MalumMenu-3.4.0\\src\\MalumMenu.csproj",
+      "projectPath": "D:\\Desktop\\AU模组菜单汉化\\MalumMenu-3.4.0\\src\\MalumMenu.csproj",
       "packagesPath": "C:\\Users\\36317\\.nuget\\packages\\",
-      "outputPath": "D:\\Desktop\\MalumMenu-3.4.0\\src\\obj\\",
+      "outputPath": "D:\\Desktop\\AU模组菜单汉化\\MalumMenu-3.4.0\\src\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "D:\\Desktop\\MalumMenu-3.4.0\\NuGet.Config",
+        "D:\\Desktop\\AU模组菜单汉化\\MalumMenu-3.4.0\\NuGet.Config",
         "C:\\Users\\36317\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [

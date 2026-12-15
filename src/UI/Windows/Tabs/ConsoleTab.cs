@@ -22,9 +22,9 @@ public class ConsoleTab : ITab
 
         CheatToggles.logDeaths = GUILayout.Toggle(CheatToggles.logDeaths, " 记录死亡人数");
 
-        CheatToggles.logShapeshifts = GUILayout.Toggle(CheatToggles.logShapeshifts, " 日志形态变更");
+        CheatToggles.logShapeshifts = GUILayout.Toggle(CheatToggles.logShapeshifts, " 记录变形日志");
 
-        CheatToggles.logVents = GUILayout.Toggle(CheatToggles.logVents, " 进入通风口");
+        CheatToggles.logVents = GUILayout.Toggle(CheatToggles.logVents, " 记录通风管道");
 
         CheatToggles.logTasks = GUILayout.Toggle(CheatToggles.logTasks, " 记录任务");
 

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "8ylySBRv7rI=",
+  "dgSpecHash": "350J6vYocWg=",
   "success": true,
-  "projectFilePath": "D:\\Desktop\\MalumMenu-3.4.0\\src\\MalumMenu.csproj",
+  "projectFilePath": "D:\\Desktop\\AU模组菜单汉化\\MalumMenu-3.4.0\\src\\MalumMenu.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\36317\\.nuget\\packages\\amongus.gamelibs.steam\\2026.9.29\\amongus.gamelibs.steam.2026.9.29.nupkg.sha512",
     "C:\\Users\\36317\\.nuget\\packages\\asmresolver\\6.0.0-beta.1\\asmresolver.6.0.0-beta.1.nupkg.sha512",
