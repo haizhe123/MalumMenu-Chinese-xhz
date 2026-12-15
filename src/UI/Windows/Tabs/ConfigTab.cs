@@ -20,10 +20,10 @@ public class ConfigTab : ITab
     {
         CheatToggles.openConfig = GUILayout.Toggle(CheatToggles.openConfig, " 打开配置文件");
 
-        CheatToggles.reloadConfig = GUILayout.Toggle(CheatToggles.reloadConfig, "重新加载配置");
+        CheatToggles.reloadConfig = GUILayout.Toggle(CheatToggles.reloadConfig, " 重新加载配置");
 
-        CheatToggles.saveProfile = GUILayout.Toggle(CheatToggles.saveProfile, "保存配置文件");
+        CheatToggles.saveProfile = GUILayout.Toggle(CheatToggles.saveProfile, " 保存配置文件");
 
-        CheatToggles.loadProfile = GUILayout.Toggle(CheatToggles.loadProfile, "读取配置文件");
+        CheatToggles.loadProfile = GUILayout.Toggle(CheatToggles.loadProfile, " 读取配置文件");
     }
 }
