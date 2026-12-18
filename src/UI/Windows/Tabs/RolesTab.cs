@@ -99,16 +99,16 @@ public class RolesTab : ITab
     {
         GUILayout.Label("工程师", GUIStylePreset.TabSubtitle);
 
-        CheatToggles.endlessVentTime = GUILayout.Toggle(CheatToggles.endlessVentTime, " 一直可以使用通风管道");
+        CheatToggles.endlessVentTime = GUILayout.Toggle(CheatToggles.endlessVentTime, " 通风管无限使用");
 
-        CheatToggles.noVentCooldown = GUILayout.Toggle(CheatToggles.noVentCooldown, " 使用通风管道无冷却");
+        CheatToggles.noVentCooldown = GUILayout.Toggle(CheatToggles.noVentCooldown, " 通风管使用无冷却");
     }
 
     private void DrawScientist()
     {
         GUILayout.Label("科学家", GUIStylePreset.TabSubtitle);
 
-        CheatToggles.endlessBattery = GUILayout.Toggle(CheatToggles.endlessBattery, " 无线电池");
+        CheatToggles.endlessBattery = GUILayout.Toggle(CheatToggles.endlessBattery, " 无限电池");
 
         CheatToggles.noVitalsCooldown = GUILayout.Toggle(CheatToggles.noVitalsCooldown, " 无冷却");
     }
